@@ -1,0 +1,221 @@
+facility_id,hospital,county,lat,lon
+1,Albany Medical Center Hospital,Albany,42.65337,-73.77383
+1002,Ellenville Regional Hospital,Ulster,41.73224,-74.38066
+1005,Glens Falls Hospital,Warren,43.30735,-73.646
+10139,New York-Presbyterian David H. Koch Center,New York,40.76479,-73.95535
+102,UPMC Chautauqua at WCA,Chautauqua,42.09154,-79.24509
+10216,Cobleskill Regional Hospital,Schoharie,42.68683,-74.48198
+10223,Calvary Hospital,Kings,40.64644,-74.02103
+1028,Newark-Wayne Community Hospital,Wayne,43.05973,-77.10224
+103,UPMC Chautauqua at WCA,Chautauqua,42.09124,-79.23287
+10355,David H. Koch Center For Cancer Care,New York,40.76759,-73.95158
+1039,NewYork-Presbyterian/Hudson Valley Hospital,Westchester,41.29151,-73.89334
+1045,White Plains Hospital Center,Westchester,41.02633,-73.76959
+1046,Winifred Masterson Burke Rehabilitation Hospital,Westchester,41.01519,-73.75573
+1047,New York-Presbyterian Westchester Behavioral Health Center,Westchester,41.02984,-73.75829
+1061,Montefiore Mount Vernon Hospital,Westchester,40.91248,-73.84
+1072,Montefiore New Rochelle Hospital,Westchester,40.91302,-73.78709
+1097,SJRH - St Johns Division,Westchester,40.96826,-73.88503
+1098,St. Joseph's Medical Center,Westchester,40.92951,-73.896960000000007
+1099,SJRH - Park Care Pavilion,Westchester,40.93961,-73.89218
+111,Westfield Memorial Hospital Inc,Chautauqua,42.32796,-79.56941
+1117,Northern Westchester Hospital,Westchester,41.19677,-73.72451
+1122,New York-Presbyterian Westchester,Westchester,40.94167,-73.83633
+1124,SJRH - Dobbs Ferry Pavillion,Westchester,41.01472,-73.86226
+1129,Phelps Hospital,Westchester,41.10764,-73.85967
+1133,St. Joseph's MC-St. Vincent's Westchester Division,Westchester,40.98927,-73.71046
+1138,Blythedale Children's Hospital,Westchester,41.07641,-73.79877
+1139,Westchester Medical Center,Westchester,41.08773,-73.80399
+114,"Brooks-TLC Hospital System, Inc.",Chautauqua,NA,NA
+1153,Wyoming County Community Hospital,Wyoming,NA,NA
+1158,Soldiers and Sailors Memorial Hospital of Yates County,Yates,42.67071,-77.05982
+116,Arnot Ogden Medical Center,Chemung,42.09928,-76.82678
+1164,BronxCare Hospital Center,Bronx,40.83177,-73.90366
+1165,Jacobi Medical Center,Bronx,40.85739,-73.84674
+1168,Montefiore Medical Center-Wakefield Hospital,Bronx,40.89457,-73.86142
+1169,Montefiore Medical Center - Henry & Lucy Moses Div,Bronx,40.87987,-73.8799
+1172,Lincoln Medical & Mental Health Center,Bronx,40.81766,-73.92421
+1175,Calvary Hospital Inc,Bronx,40.84729,-73.84466
+1176,SBH Health System,Bronx,40.85391,-73.89101
+1178,BronxCare Hospital Center,Bronx,40.84361,-73.91154
+118,St. Joseph's Hospital,Chemung,42.09145,-76.79686
+1186,North Central Bronx Hospital,Bronx,40.88051,-73.88154
+12,Lakeview Center for Mental Health and Wellness,Oswego,43.45942,-76.50679
+128,Chenango Memorial Hospital Inc,Chenango,42.54181,-75.52477
+1286,Brookdale Hospital Medical Center,Kings,40.65507,-73.91258
+1288,Brooklyn Hospital Center - Downtown Campus,Kings,40.68984,-73.97746
+1293,Maimonides Midwood Community Hospital,Kings,40.61342,-73.94897
+1294,NYC Health + Hospitals/South Brooklyn Health,Kings,40.58662,-73.9658
+1301,Kings County Hospital Center,Kings,40.65582,-73.9441
+1304,NYU Langone Hospital-Brooklyn,Kings,40.64659,-74.02044
+1305,Maimonides Medical Center,Kings,40.63942,-73.99839
+1306,NewYork-Presbyterian Brooklyn Methodist Hospital,Kings,40.66809,-73.9789
+1309,Interfaith Medical Center,Kings,40.67794,-73.93752
+1315,Kingsbrook Jewish Medical Center,Kings,40.65944,-73.93404
+1318,Wyckoff Heights Medical Center,Kings,NA,NA
+1320,University Hospital of Brooklyn,Kings,40.65452,-73.94504
+1324,Mount Sinai Brooklyn,Kings,40.61795,-73.94323
+135,The University of Vermont Health Network - Champlain Valley Physicians Hospital,Clinton,44.70028,-73.46675
+1437,New York-Presbyterian/Lower Manhattan Hospital,New York,40.71043,-74.00549
+1438,Bellevue Hospital Center,New York,40.7396,-73.97651
+1439,Mount Sinai Beth Israel,New York,NA,NA
+1445,Harlem Hospital Center,New York,40.81435,-73.94051
+1446,NYU Langone Orthopedic Hospital,New York,40.73413,-73.98307
+1447,Hospital for Special Surgery,New York,40.76538,-73.95418
+1450,Lenox Hill Hospital,New York,40.77391,-73.96063
+1453,Memorial Hospital for Cancer and Allied Diseases,New York,40.76439,-73.95681
+1454,Metropolitan Hospital Center,New York,40.78478,-73.94368
+1456,Mount Sinai Hospital,New York,40.79048,-73.95377
+1458,New York-Presbyterian Hospital - New York Weill Cornell Center,New York,40.76408,-73.95493
+146,Columbia Memorial Hospital,Columbia,42.24624,-73.77631
+1460,New York Eye and Ear Infirmary of Mount Sinai,New York,40.73219,-73.98471
+1463,NYU Langone Hospitals,New York,40.74287,-73.97416
+1464,New York-Presbyterian Hospital - Columbia Presbyterian Center,New York,40.84131,-73.94065
+1466,Mount Sinai West,New York,40.77009,-73.98778
+1469,Mount Sinai Morningside,New York,40.80591,-73.96164
+1486,Henry J. Carter Specialty Hospital,New York,40.80298,-73.94081
+15417,St. Peter's Hospital - SPARC,Rensselaer,42.74284,-73.67645
+15437,Mount Sinai -  Behavioral Health Center,New York,40.72082,-73.99109
+15464,"Lockport Memorial Hospital, a Campus of Mount St Mary`s",Niagara,43.14885,-78.70661
+15478,Wynn Hospital,Oneida,43.10333,-75.23508
+15485,The University of Vermont Health Network - Alice Hyde Medical Center,Franklin,44.85726,-74.29157
+15620,Wyoming County Community Hospital,Wyoming,42.75345,-78.13235
+158,Guthrie Cortland Medical Center,Cortland,42.60905,-76.1862
+1626,Elmhurst Hospital Center,Queens,40.74432,-73.88572
+1628,Flushing Hospital Medical Center,Queens,40.75553,-73.81548
+1629,Jamaica Hospital Medical Center,Queens,40.70141,-73.8163
+1630,Long Island Jewish Medical Center,Queens,40.75467,-73.70664
+1633,Queens Hospital Center,Queens,40.71722,-73.80358
+1635,St Johns Episcopal Hospital So Shore,Queens,40.59864,-73.75277
+1637,NewYork-Presbyterian/Queens,Queens,40.74752,-73.82604
+1638,Long Island Jewish Forest Hills,Queens,40.72875,-73.85104
+1639,Mount Sinai Hospital - Mount Sinai Hospital of Queens,Queens,40.76827,-73.92446
+165,O'Connor Hospital,Delaware,42.26924,-74.91555
+1692,Woodhull Medical & Mental Health Center,Kings,40.70054,-73.94171
+170,Margaretville Hospital,Delaware,42.14769,-74.64309
+1737,Staten Island University Hospital Prince's Bay,Richmond,40.51677,-74.19681
+1738,Richmond University Medical Center,Richmond,40.63581,-74.10667
+174,Delaware Valley Hospital Inc,Delaware,42.16561,-75.12812
+1740,Staten Island University Hosp-North,Richmond,40.58453,-74.08561
+180,Mid-Hudson Valley Division of Westchester Medical Center,Dutchess,41.7175,-73.92819
+181,Vassar Brothers Medical Center,Dutchess,41.69452,-73.9358
+192,Northern Dutchess Hospital,Dutchess,41.93422,-73.91233
+2,Albany Medical Center - South Clinical Campus,Albany,42.64548,-73.77829
+207,Buffalo General Medical Center,Erie,42.90039,-78.865710000000007
+208,John R. Oishei Children's Hospital,Erie,42.90072,-78.8672
+210,Erie County Medical Center,Erie,42.92717,-78.82922
+213,Mercy Hospital of Buffalo,Erie,42.84853,-78.81286
+216,Roswell Park Cancer Institute,Erie,42.89852,-78.86501
+218,Sisters of Charity Hospital,Erie,42.92905,-78.84995
+245,Stony Brook University Hospital,Suffolk,40.90922,-73.1152
+267,Kenmore Mercy Hospital,Erie,42.97785,-78.87875
+280,Bertrand Chaffee Hospital,Erie,42.50858,-78.6591
+292,Sisters of Charity Hospital - St. Joseph Campus,Erie,42.91464,-78.78424
+303,The University of Vermont Health Network - Elizabethtown Community Hospital,Essex,44.21547,-73.59656
+3058,Montefiore Med Center - Jack D Weiler Hosp of A Einstein College Div,Bronx,40.84958,-73.84506
+3067,Millard Fillmore Suburban Hospital,Erie,42.99122,-78.72982
+324,Adirondack Medical Center-Saranac Lake Site,Franklin,44.34393,-74.14436
+325,The University of Vermont Health Network - Alice Hyde Medical Center,Franklin,NA,NA
+330,Nathan Littauer Hospital,Fulton,43.0681,-74.33064
+3376,Cohen Children's Medical Center,Queens,NA,NA
+339,United Memorial Medical Center North Street Campus,Genesee,43.00404,-78.17748
+340,United Memorial Medical Center Bank Street Campus,Genesee,42.99844,-78.18159
+362,Little Falls Hospital,Herkimer,43.04396,-74.84746
+367,Samaritan Medical Center,Jefferson,43.96493,-75.91283
+37,Cuba Memorial Hospital Inc,Allegany,42.21347,-78.28751
+377,"River Hospital, Inc.",Jefferson,44.3373,-75.91999
+379,Carthage Area Hospital Inc,Jefferson,43.98607,-75.59542
+383,Lewis County General Hospital,Lewis,43.79568,-75.49815
+39,Memorial Hosp of Wm F & Gertrude F Jones A/K/A Jones Memorial Hosp,Allegany,42.12292,-77.94997
+393,Nicholas H. Noyes Memorial Hospital,Livingston,42.55196,-77.70019
+397,Oneida Health Hospital,Madison,43.07869,-75.65445
+3975,New York-Presbyterian Hospital - Allen Hospital,New York,40.87248,-73.91277
+4,Samaritan Hospital - Albany Memorial Campus,Albany,42.67427,-73.74927
+401,Community Memorial Hospital Inc,Madison,42.81401,-75.54196
+409,Highland Hospital,Monroe,43.13577,-77.60754
+411,Rochester General Hospital,Monroe,43.19262,-77.5845
+412,Unity Specialty Hospital,Monroe,43.14901,-77.63614
+413,Strong Memorial Hospital,Monroe,43.12292,-77.62431
+42,United Health Services Hospitals Inc. - Binghamton General Hospital,Broome,42.08806,-75.91423
+43,Our Lady of Lourdes Memorial Hospital,Broome,42.09261,-75.93565
+471,The Unity Hospital of Rochester,Monroe,43.19155,-77.70154
+482,St. Mary's Healthcare - Amsterdam Memorial Campus,Montgomery,42.9612,-74.18627
+484,St. Mary's Healthcare,Montgomery,42.95376,-74.21619
+490,Glen Cove Hospital,Nassau,40.87173,-73.62159
+5,St. Peter's Hospital,Albany,42.65754,-73.80388
+511,NYU Langone Hospital-Long Island,Nassau,40.7417,-73.64308
+513,Mercy Hospital,Nassau,40.68841,-73.63324
+518,Long Island Jewish Valley Stream,Nassau,40.68179,-73.68581
+527,Mount Sinai South Nassau,Nassau,NA,NA
+528,Nassau University Medical Center,Nassau,40.72535,-73.55432
+541,North Shore University Hospital,Nassau,40.77924,-73.70289
+550,Syosset Hospital,Nassau,40.81024,-73.50861
+551,St. Joseph Hospital,Nassau,40.72585,-73.47871
+552,Plainview Hospital,Nassau,40.77447,-73.47826
+563,St. Francis Hospital & Heart Center,Nassau,40.8003,-73.6691
+565,Eastern Niagara Hospital - Lockport Division,Niagara,NA,NA
+574,Niagara Falls Memorial Medical Center,Niagara,43.09405,-79.0504
+58,United Health Services Hospitals Inc. - Wilson Medical Center,Broome,42.11506,-75.95912
+581,Degraff Memorial Hospital,Niagara,43.02615,-78.86246
+583,Mount St. Mary's Hospital and Health Center,Niagara,43.15413,-79.0324
+589,"Rome Memorial Hospital, Inc",Oneida,43.22993,-75.44347
+598,St Elizabeth Medical Center,Oneida,43.08305,-75.26822
+599,Faxton-St Lukes Healthcare St Lukes Division,Oneida,43.09808,-75.27546
+628,UPSTATE University Hospital at Community General,Onondaga,43.00782,-76.17025
+630,St. Joseph's Hospital Health Center,Onondaga,43.05574,-76.14938
+635,University Hospital SUNY Health Science Center,Onondaga,43.04262,-76.13881
+636,Crouse Hospital,Onondaga,43.04111,-76.13793
+66,Olean General Hospital,Cattaraugus,42.08984,-78.42688
+671,Geneva General Hospital,Ontario,42.87575,-76.98743
+676,Clifton Springs Hospital and Clinic,Ontario,42.96054,-77.13886
+678,F.F. Thompson Hospital,Ontario,42.87503,-77.28982
+694,St Luke's Cornwall Hospital/Newburgh,Orange,41.50302,-74.01513
+699,Garnet Health Medical Center,Orange,41.43995,-74.36874
+704,St Anthony Community Hospital,Orange,41.26059,-74.35718
+708,Bon Secours Community Hospital,Orange,41.36792,-74.68249
+718,Medina Memorial Hospital,Orleans,43.22364,-78.39714
+727,Oswego Hospital,Oswego,43.45478,-76.51643
+739,A.O. Fox Memorial Hospital,Otsego,42.4574,-75.05326
+746,Mary Imogene Bassett Hospital,Otsego,42.69579,-74.92268
+752,Putnam Hospital,Putnam,41.38477,-73.66441
+755,Samaritan Hospital - St. Mary's Campus,Rensselaer,42.74338,-73.67574
+756,Samaritan Hospital,Rensselaer,42.73357,-73.67146
+775,Helen Hayes Hospital,Rockland,41.21389,-73.986
+776,Montefiore Nyack,Rockland,41.09625,-73.92496
+779,Good Samaritan Hospital of Suffern,Rockland,41.11225,-74.133
+798,Claxton-Hepburn Medical Center,Saint Lawrence,NA,NA
+804,Massena Hospital,Saint Lawrence,44.93636,-74.90795
+812,Gouverneur Hospital,Saint Lawrence,44.33821,-75.47441
+815,Canton-Potsdam Hospital,Saint Lawrence,44.67615,-74.98153
+817,Clifton-Fine Hospital,Saint Lawrence,44.16272,-75.05581
+818,Saratoga Hospital,Saratoga,43.08484,-73.79634
+829,Ellis Hospital,Schenectady,42.81984,-73.91875
+831,Sunnyview Hospital and Rehabilitation Center,Schenectady,42.82206,-73.91365
+848,Ellis Hospital - Bellevue Woman's Care Center Division,Schenectady,42.79357,-73.87909
+85,Auburn Community Hospital,Cayuga,42.94081,-76.56476
+851,Cobleskill Regional Hospital,Schoharie,NA,NA
+858,Schuyler Hospital,Schuyler,42.35154,-76.85863
+866,Corning Hospital,Steuben,42.14129,-77.04756
+870,St. James Hospital,Steuben,42.31444,-77.66016
+873,Ira Davenport Memorial Hospital,Steuben,42.37295,-77.27866
+885,Long Island Community Hospital at NYU Langone Health,Suffolk,40.77891,-72.97804
+889,Stony Brook Southampton Hospital,Suffolk,40.88576,-72.38069
+891,Stony Brook Eastern Long Island Hospital,Suffolk,41.11096,-72.36128
+895,John T Mather Memorial Hospital of Port Jefferson New York Inc,Suffolk,40.93816,-73.05389
+896,St. Charles Hospital,Suffolk,40.94753,-73.06008
+9059,Crouse Hospital - Commonwealth Division,Onondaga,43.09916,-76.09863
+913,Huntington Hospital,Suffolk,40.87951,-73.41744
+924,South Shore University Hospital,Suffolk,40.72501,-73.24037
+925,Good Samaritan Hospital Medical Center,Suffolk,40.69409,-73.29447
+9250,The Burdett Care Center,Rensselaer,NA,NA
+938,Peconic Bay Medical Center,Suffolk,40.9348,-72.6753
+943,St Catherine of Siena Hospital,Suffolk,40.86753,-73.22022
+9431,St. Peter's Addiction Recovery Center,Albany,42.70125,-73.90497
+968,Garnet Health Medical Center - Catskills - G. Hermann Site,Sullivan,41.74115,-75.04659
+971,Garnet Health Medical Center - Catskills,Sullivan,41.70659,-74.73599
+9750,Montefiore Hutchinson Campus,Bronx,40.85256,-73.83954
+977,Cayuga Medical Center at Ithaca,Tompkins,42.46983,-76.5369
+98,"Brooks-TLC Hospital System, Inc.",Chautauqua,42.48077,-79.33387
+9882,Josie Robertson Surgery Center,Manhattan,40.76019,-73.95871
+989,HealthAlliance Hospital Mary's Avenue Campus,Ulster,41.92161,-73.99988
+990,HealthAlliance Hospital Broadway Campus,Ulster,41.92643,-73.99545
